@@ -4,7 +4,7 @@
 
 ---
 
-🔴 It is suitable for large device & light mode only *(Not responsive and not suitable for dark)*
+🔴 It is suitable for large device & light mode only *(Not responsive and not suitable for dark mode)*
 
 ---
 
